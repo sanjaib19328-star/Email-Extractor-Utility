@@ -1,0 +1,28 @@
+===== VALID EMAILS (UNIQUE) =====
+
+alice@yahoo.com
+customer.support@service.com
+hr.recruitment@business.net
+internships@techworld.org
+john@gmail.com
+robert@company.org
+
+
+===== INVALID EMAILS (UNIQUE) =====
+
+support@gmail
+temp@yahoo
+
+
+===== DUPLICATES =====
+
+john@gmail.com -> appears 2 times
+
+
+===== SUMMARY =====
+
+Total Emails Found : 8
+Unique Emails      : 7
+Valid Emails       : 6
+Invalid Emails     : 2
+Duplicate Emails   : 1
